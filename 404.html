@@ -1,1 +1,47 @@
-<!DOCTYPE html><html lang="en"> <head> <meta charset="UTF-8"/> <meta name="viewport" content="width=device-width, initial-scale=1.0"/> <title>Mahdyar</title> <meta name="theme-color" content="#000000"/> <meta name="robots" content="index, follow"/> <meta name="title" content="Mahdyar - not found"/> <meta name="description" content="Mahdyar's personal website"/> <meta name="keywords" content="mahdyar, developer, programmer, hasanpour, mahdyar hasanpour, web developer, personal website, programmierer, مهدیار, مهدیار حسن‌پور, حسن پور, مهدیار حسن پور, حسن‌پور, برنامه‌نویس,برنامه نویس"/> <meta property="og:title" content="Mahdyar Hasanpour"/> <meta property="og:description" content="Mahdyar's personal website"/> <meta property="og:url" content="https://mahdyar.me"/> <meta property="og:site_name" content="Mahdyar"/> <meta property="og:image" content="https://mahdyar.me/images/mh.png"/> <link href="https://mahdyar.me/images/m.ico" rel="shortcut icon"/> <style>@font-face{font-family: "Dancing"; src: url("fonts/Dancing.ttf") format("truetype"); src: url("fonts/Dancing.otf") format("opentype");}body{background: #000000; font-family: "Dancing"; overflow-x: hidden;}.ml10{position: relative; font-weight: 900; font-size: 1.5em; white-space: pre-line;}.ml10 .text-wrapper{position: relative; display: inline-block; padding-top: 4em; padding-right: 0.05em; padding-bottom: 0.1em; overflow: hidden;}.ml10 .letter{display: inline-block; line-height: 1em; transform-origin: 0 0;}.description{padding-top: 30px; opacity: 0; font-size: 0.7em; color: #dddddd;}.description a{color: #9b1515; text-decoration: none;}.description a:hover{border-bottom: 2px dashed #dddddd;}@media screen and (-webkit-min-device-pixel-ratio: 0){.notfound{margin: 4% auto 0 auto; text-align: center; font-size: 30px; color: #ffffff; max-width: 700px;}}@media (max-width: 1024px){.notfound{margin: 4% auto 0 auto !important; max-width: 700px; font-size: 40px;}}@media (max-width: 520px){.notfound{margin: 50px auto 0 auto !important; max-width: 250px; font-size: 23px;}}@media (max-height: 425px){.notfound{margin: -40px auto 0 auto !important; max-width: 400px; font-size: 18px;}}</style> </head> <body> <div class="notfound"> <h1 class="ml10"> <span class="text-wrapper"> <span class="letters"> 404: I couldn't find what you were looking for. :(</span > <p class="description"> If you were looking for me, just type <a href="https://mahdyar.me">mahdyar.me.</a> </p></span> </h1> </div><script src="https://mahdyar.me/anime.min.js"></script> <script>var textWrapper=document.querySelector(".ml10 .letters"); textWrapper.innerHTML=textWrapper.textContent.replace( /\S/g, "<span class='letter'>$&</span>" ); anime .timeline() .add({targets: ".ml10 .letter", rotateY: [-90, 0], duration: 300, delay: (el, i)=> 45 * i,}) .add({targets: ".description", translateY: -30, opacity: 1,}); </script> </body></html>
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Mahdyar</title>
+<meta name="theme-color" content="#03050c"/>
+<meta name="robots" content="index, follow"/>
+<meta name="title" content="Mahdyar - not found"/>
+<meta name="description" content="Mahdyar's personal website"/>
+<meta name="keywords" content="mahdyar, developer, programmer, hasanpour, mahdyar hasanpour, web developer, personal website, programmierer, مهدیار, مهدیار حسن‌پور, حسن پور, مهدیار حسن پور, حسن‌پور, برنامه‌نویس,برنامه نویس"/>
+<meta property="og:title" content="Mahdyar Hasanpour"/>
+<meta property="og:description" content="Mahdyar's personal website"/>
+<meta property="og:url" content="https://mahdyar.me"/>
+<meta property="og:site_name" content="Mahdyar"/>
+<meta property="og:image" content="https://mahdyar.me/images/mh.png"/>
+<link href="/images/m.ico" rel="shortcut icon"/>
+    <link rel="stylesheet" href="/style.css">
+    <script defer src="/scene.js"></script>
+</head>
+<body>
+    <canvas aria-hidden="true"></canvas>
+    <header>
+        <div class="identity">
+            <svg aria-hidden="true" viewBox="0 47 160 103"><path d="M0,149.44H39.45V96L0,135.5ZM159.19,91.21l-.4-2.08a50.94,50.94,0,0,0-14.1-26.93,49.46,49.46,0,0,0-36.16-14.92A50,50,0,0,0,78.4,56.94a49.63,49.63,0,0,0-29.95-9.67A49.46,49.46,0,0,0,12.28,62.19L0,74.48v55.76L40.17,90.07a11.38,11.38,0,0,1,8.47-3.35,10.74,10.74,0,0,1,8,3.51,11.18,11.18,0,0,1,3.47,8.12v51.08H99.53V98.36a62.05,62.05,0,0,0-.54-7l1.25-1.25a11.39,11.39,0,0,1,8.47-3.35,10.74,10.74,0,0,1,8,3.51,11.18,11.18,0,0,1,3.47,8.12v31.88Z"/></svg>
+            Mahdyar Hasanpour
+        </div>
+        <div class="controls" hidden>
+            <button id="sound" aria-pressed="false" aria-label="Ambient sound">
+                <span class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+                <span class="label">Sound off</span>
+            </button>
+            <button id="motion" aria-label="Pause animation">
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                    <path class="pause" d="M5 4h3v12H5zM12 4h3v12h-3z"/>
+                    <path class="play" d="M5 3l12 7-12 7z"/>
+                </svg>
+            </button>
+        </div>
+    </header>
+    <main>
+        <section>
+            <h1>404: I couldn't find what you were looking for. :(</h1>
+            <p>If you were looking for me, just type <a href="https://mahdyar.me">mahdyar.me.</a></p>
+        </section>
+    </main>
+</body>
+</html>
